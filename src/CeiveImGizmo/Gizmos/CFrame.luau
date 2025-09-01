@@ -73,7 +73,7 @@ function Gizmo:Update(PropertyTable)
 	Ceive.PushProperty("AlwaysOnTop", PropertyTable.AlwaysOnTop)
 	Ceive.PushProperty("Transparency", PropertyTable.Transparency)
 
-	self:Draw(PropertyTable.Origin, PropertyTable.End)
+	self:Draw(PropertyTable.Transform, PropertyTable.Scale)
 end
 
 return Gizmo
